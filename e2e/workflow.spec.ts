@@ -8,7 +8,9 @@ test("sample layout, merge preview, paper settings and print PDF download", asyn
   await page.goto("/");
   await expect(page.getByText("AwardPrint").first()).toBeVisible();
   await page.getByRole("button", { name: "プレビュー" }).click();
-  await expect(page.locator(".paper")).toContainText("西条小学校");
+  // 下絵に「学校」が印字されているため、サンプルは {学校名:校名}{学校名:種別略} で「西条小」と差し込む
+  await expect(page.locator(".paper")).toContainText("西条小");
+  await expect(page.locator(".paper")).not.toContainText("西条小学校");
   await expect(page.locator(".paper")).toContainText("山田太郎");
   await page.screenshot({
     path: "test-results/sample-layout.png",
