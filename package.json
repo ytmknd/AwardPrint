@@ -16,7 +16,7 @@
     "exceljs": "^4.4.0",
     "harfbuzzjs": "^1.6.2",
     "jszip": "^3.10.2",
-    "lucide-react": "^0.468.0",
+    "lucide-react": "^1.94.0",
     "papaparse": "^5.7.1",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^4.10.38",
